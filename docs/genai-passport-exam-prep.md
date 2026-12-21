@@ -1,6 +1,6 @@
 # Privacy Policy / プライバシーポリシー
 
-**Effective Date / 発効日:** December 21, 2026 / 2026-12-21 (JST)
+**Effective Date / 発効日:** December 22, 2026 / 2026-12-22 (JST)
 
 ---
 
@@ -55,7 +55,12 @@ GoogleによるAI入出力の利用・保持は、適用されるサービス・
 
 ### 広告・購入
 
-本アプリは広告を表示せず、アプリ内課金もありません（本ポリシー発効時点）。
+本アプリは広告を表示しません。
+
+有料コンテンツ（プレミアム版・買い切り）の購入機能が有効な場合は、Google Play または Apple が購入・支払情報を処理します。
+本アプリは購入状態を有料コンテンツ（全問題およびAI解説の上限拡張）の利用権の判定に利用します。
+Android の利用権キャッシュは購入署名の検証と購入の承認後にアプリ・商品に対応するマーカーのみを端末内の暗号化領域へ保存し、生の購入トークンや署名済み購入証明は保持しません（端末内での検証です）。iOS は StoreKit の利用権を使用します。
+開発者はアプリ独自の支払画面でクレジットカード情報等を直接収集しません。実際の購入処理・ストア記録には各プラットフォームのポリシーが適用されます。
 
 ### 保持・削除・問い合わせ
 
@@ -83,5 +88,5 @@ Utilization Guild Association (GUGA). The app is not directed to children under 
 - **Optional quality-improvement statistics (off by default)**: only if you turn it on, anonymous answer statistics (exam/question IDs, question revision and content hash, selected choice letter, first/repeat attempt class and previous outcome, coarse proficiency band, elapsed answer time in ms, quiz mode, app version, platform, locale, consent version) are sent in batches to Firestore. No name, email, device/advertising ID, persistent user ID, wall-clock timestamps or free text. Turning it off immediately deletes unsent data on the device.
 - **Optional question reports**: when you tap "send anonymous report", the question ID, revision/content hash, reason code, app version and platform are sent. No free text or user ID.
 - **Optional AI**: only for users who confirm they are 18+ and consent. The question, choices, correct answer, explanation, your question (≤200 chars) and recent conversation (≤12 messages, ≤700 chars each) are sent via Firebase AI Logic to Google AI/Gemini. Do not enter personal or confidential information. AI answers may be wrong. See the [Gemini API terms](https://ai.google.dev/gemini-api/terms).
-- **No ads or in-app purchases** at the effective date.
+- **No ads; optional one-time purchase**: the app displays no ads. If you purchase the optional one-time Premium upgrade, Google Play or Apple processes the payment and purchase records under their policies. On Android, after client-side signature verification and acknowledgment, the app stores only a local verified entitlement marker in encrypted preferences (no raw purchase tokens or signed receipts). On iOS, StoreKit entitlements are used. The developer does not collect payment card details directly.
 - **Contact**: musa561128@gmail.com. Changes will be reflected on this page.
