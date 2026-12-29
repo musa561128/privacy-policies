@@ -15,3 +15,4 @@ Please select the application below to view its Privacy Policy:
 - [AI Face Mosaic (AI顔モザイク)](ai-face-mosaic)
 - [GH-300 Exam Prep for iOS (GH-300模試)](gh-300-exam-prep)
 - [生成AIパスポート 2027 模試 (GenAI Passport 2027 Exam Prep)](genai-passport-exam-prep)
+- [G検定 2027 模試 (G-Kentei 2027 Exam Prep)](g-kentei-exam-prep)
